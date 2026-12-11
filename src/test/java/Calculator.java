@@ -7,6 +7,7 @@ public class Calculator {
         return a - b;
     }
     public void post(){
-
+    }
+    public void delete(){
     }
 }
